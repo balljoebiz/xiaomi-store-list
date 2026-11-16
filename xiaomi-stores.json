@@ -1,11 +1,11 @@
 {
   "source": "https://go.buy.mi.com/hk/authorizedstore/getdata",
   "sourcePage": "https://www.mi.com/hk/store/xiaomi-store",
-  "updatedAt": "2026-10-30T04:12:02.061Z",
-  "contentHash": "60c31b1b7ccda543",
+  "updatedAt": "2026-11-16T13:52:52.781Z",
+  "contentHash": "4db218a66e670b5b",
   "closedAfterDays": 30,
-  "count": 41,
-  "activeCount": 41,
+  "count": 42,
+  "activeCount": 42,
   "removedCount": 0,
   "closedCount": 0,
   "storeTypeInfo": {
@@ -1356,6 +1356,32 @@
       "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00047",
       "firstSeen": "2026-10-30T04:12:02.061Z",
       "lastSeen": "2026-10-30T04:12:02.061Z",
+      "removedAt": null,
+      "state": "active"
+    },
+    {
+      "id": "SQHK00050",
+      "name": "小米之家中國（香港）沙田新城市广场授權店",
+      "shortName": "沙田新城市广场授權店",
+      "type": "授權店",
+      "typeKey": "authorized",
+      "region": "新界",
+      "district": "沙田區",
+      "address": "沙田區新城市廣場1期6樓Shop 606號舖",
+      "fullAddress": "沙田區新城市廣場1期6樓Shop 606號舖，沙田區，新界，香港",
+      "phones": [
+        "+852 53376160"
+      ],
+      "hours": "資料從缺",
+      "hoursGroups": [],
+      "geo": {
+        "lat": 22.381617,
+        "lng": 114.188601
+      },
+      "mapUrl": "https://www.google.com/maps?q=22.381617,114.188601",
+      "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00050",
+      "firstSeen": "2026-11-16T13:52:52.781Z",
+      "lastSeen": "2026-11-16T13:52:52.781Z",
       "removedAt": null,
       "state": "active"
     },

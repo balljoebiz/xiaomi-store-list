@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-30T04:12:02.061Z",
+  "updatedAt": "2026-11-16T13:52:52.781Z",
   "closedAfterDays": 30,
   "stores": {
     "MIHK00001": {
@@ -1666,6 +1666,33 @@
       "lastSeen": "2026-10-30T04:12:02.061Z",
       "removedAt": null,
       "signature": "872b00870fa79bcf"
+    },
+    "SQHK00050": {
+      "storeNo": "SQHK00050",
+      "id": "SQHK00050",
+      "name": "小米之家中國（香港）沙田新城市广场授權店",
+      "shortName": "沙田新城市广场授權店",
+      "type": "授權店",
+      "typeKey": "authorized",
+      "region": "新界",
+      "district": "沙田區",
+      "address": "沙田區新城市廣場1期6樓Shop 606號舖",
+      "fullAddress": "沙田區新城市廣場1期6樓Shop 606號舖，沙田區，新界，香港",
+      "phones": [
+        "+852 53376160"
+      ],
+      "hours": "資料從缺",
+      "hoursGroups": [],
+      "geo": {
+        "lat": 22.381617,
+        "lng": 114.188601
+      },
+      "mapUrl": "https://www.google.com/maps?q=22.381617,114.188601",
+      "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00050",
+      "firstSeen": "2026-11-16T13:52:52.781Z",
+      "lastSeen": "2026-11-16T13:52:52.781Z",
+      "removedAt": null,
+      "signature": "fbea3c9e4a25d8f9"
     }
   }
 }
