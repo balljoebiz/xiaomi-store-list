@@ -1,8 +1,8 @@
 {
   "source": "https://go.buy.mi.com/hk/authorizedstore/getdata",
   "sourcePage": "https://www.mi.com/hk/store/xiaomi-store",
-  "updatedAt": "2026-11-16T13:52:52.781Z",
-  "contentHash": "4db218a66e670b5b",
+  "updatedAt": "2026-12-04T06:11:54.908Z",
+  "contentHash": "14540bf8a2498392",
   "closedAfterDays": 30,
   "count": 42,
   "activeCount": 42,
@@ -1321,8 +1321,8 @@
     },
     {
       "id": "SQHK00047",
-      "name": "小米之家中國（香港）沙田置富第一城授權店",
-      "shortName": "沙田置富第一城授權店",
+      "name": "小米之家中國（香港）沙田置富第一城授权店",
+      "shortName": "沙田置富第一城授权店",
       "type": "授權店",
       "typeKey": "authorized",
       "region": "新界",
@@ -1355,7 +1355,7 @@
       "mapUrl": "https://www.google.com/maps?q=22.386171,114.203662",
       "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00047",
       "firstSeen": "2026-10-30T04:12:02.061Z",
-      "lastSeen": "2026-10-30T04:12:02.061Z",
+      "lastSeen": "2026-12-04T06:11:54.908Z",
       "removedAt": null,
       "state": "active"
     },
