@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:11:54.908Z",
+  "updatedAt": "2026-12-09T19:14:15.467Z",
   "closedAfterDays": 30,
   "stores": {
     "MIHK00001": {
@@ -1666,6 +1666,33 @@
       "lastSeen": "2026-12-04T06:11:54.908Z",
       "removedAt": null,
       "signature": "c506bde0494f043c"
+    },
+    "SQHK00048": {
+      "storeNo": "SQHK00048",
+      "id": "SQHK00048",
+      "name": "小米之家中國(香港) 旺角东MOKO授权店",
+      "shortName": "小米之家中國(香港) 旺角东MOKO授权店",
+      "type": "授權店",
+      "typeKey": "authorized",
+      "region": "九龍",
+      "district": "油尖旺區",
+      "address": "九龍旺角太子道西193號，MOKO Podium L4 408&417",
+      "fullAddress": "九龍旺角太子道西193號, MOKO Podium L4 408&417，油尖旺區，九龍，香港",
+      "phones": [
+        "+852 52613588"
+      ],
+      "hours": "資料從缺",
+      "hoursGroups": [],
+      "geo": {
+        "lat": 22.323193,
+        "lng": 114.172319
+      },
+      "mapUrl": "https://www.google.com/maps?q=22.323193,114.172319",
+      "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00048",
+      "firstSeen": "2026-12-09T19:14:15.467Z",
+      "lastSeen": "2026-12-09T19:14:15.467Z",
+      "removedAt": null,
+      "signature": "c191cc313f9d27b9"
     },
     "SQHK00050": {
       "storeNo": "SQHK00050",
