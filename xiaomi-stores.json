@@ -1,8 +1,8 @@
 {
   "source": "https://go.buy.mi.com/hk/authorizedstore/getdata",
   "sourcePage": "https://www.mi.com/hk/store/xiaomi-store",
-  "updatedAt": "2026-12-09T19:14:15.467Z",
-  "contentHash": "ab6b4157476c4697",
+  "updatedAt": "2026-12-10T21:09:56.129Z",
+  "contentHash": "b216020593b44b53",
   "closedAfterDays": 30,
   "count": 43,
   "activeCount": 43,
@@ -344,10 +344,24 @@
       "address": "九龍旺角太子道西193號，MOKO Podium L4 408&417",
       "fullAddress": "九龍旺角太子道西193號, MOKO Podium L4 408&417，油尖旺區，九龍，香港",
       "phones": [
-        "+852 52613588"
+        "+852 26622230"
       ],
-      "hours": "資料從缺",
-      "hoursGroups": [],
+      "hours": "星期一至日 11:00-21:00",
+      "hoursGroups": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "11:00",
+          "close": "21:00"
+        }
+      ],
       "geo": {
         "lat": 22.323193,
         "lng": 114.172319
@@ -355,7 +369,7 @@
       "mapUrl": "https://www.google.com/maps?q=22.323193,114.172319",
       "detailUrl": "https://www.mi.com/hk/store/xiaomi-store/detail/SQHK00048",
       "firstSeen": "2026-12-09T19:14:15.467Z",
-      "lastSeen": "2026-12-09T19:14:15.467Z",
+      "lastSeen": "2026-12-10T21:09:56.129Z",
       "removedAt": null,
       "state": "active"
     },
